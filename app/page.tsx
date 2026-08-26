@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const EMAIL = "fortuneokwu@gmail.com";
 const YEAR = new Date().getFullYear();
 
@@ -27,6 +29,15 @@ export default function Home() {
 
       {/* content */}
       <main className="relative z-10 flex w-full max-w-xl flex-col items-center text-center">
+        <Image
+          src="/favicon.png"
+          alt="Fortune Okwu logo"
+          width={44}
+          height={44}
+          className="animate-fade-up mb-6 rounded-lg"
+          priority
+        />
+
         <div
           className="animate-fade-up mb-8 flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-1.5 text-xs tracking-wider text-muted"
           style={{ animationDelay: "0.05s" }}
